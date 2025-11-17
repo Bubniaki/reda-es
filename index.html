@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site de Redações</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- TELA INICIAL -->
+    <div id="telaInicial" class="tela-inicial active">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqFwsHzwKbG1w0TTcRlzu7P6mpcf0Z0Fm2GA&s" alt="logo Colegio Padre Cláudio Morelli" class="topo-imagem">
+        <div class="tela-box">
+            <h1>Bem-vindo ao Projeto de Redações</h1>
+            <p>
+               Este projeto tem por objetivo mostrar o desenvolvimento ardo de 14 redações bem estruturadas e completas feitas pelo aluno Eduardo Bubniaki que foram pedidas pela Professora Simone e, por complemento, um site pedido pelo Professor Rafael (Buiu).
+            </p>
+            <button onclick="entrar()">Acessar Redações</button>
+              
+        </div>
+        
+    </div>
+
+    <!-- CONTEÚDO DO SITE -->
+    <div id="conteudo" class="hidden">
+        <header>
+            <h1>Redações</h1>
+            <nav>
+                <a onclick="showRedacao(1)">Redação 1</a>
+                <a onclick="showRedacao(2)">Redação 2</a>
+                <a onclick="showRedacao(3)">Redação 3</a>
+                <a onclick="showRedacao(4)">Redação 4</a>
+                <a onclick="showRedacao(5)">Redação 5</a>
+                <a onclick="showRedacao(6)">Redação 6</a>
+                <a onclick="showRedacao(7)">Redação 7</a>
+                <a onclick="showRedacao(8)">Redação 8</a>
+                <a onclick="showRedacao(9)">Redação 9</a>
+                <a onclick="showRedacao(10)">Redação 10</a>
+                <a onclick="showRedacao(11)">Redação 11</a>
+                <a onclick="showRedacao(12)">Redação 12</a>
+                <a onclick="showRedacao(13)">Redação 13</a>
+                <a onclick="showRedacao(14)">Redação 14</a>
+            </nav>
+            <button onclick="voltarMenu()" class="voltar-btn">Voltar ao Menu Inicial</button>
+        </header>
+
+     
+        <main>
+       <div id="redacao1" class="redacao">
+  <h2>Redação 1</h2>
+  <p>Na atual sociedade os chamados "procedimentos estéticos" estam muito em alta visto que agora virou "moda", ou seja, muitas pessoas estão a praticar esses tais procedimentos a medida que se sentem incomodados por determinada parte do seu corpo não os agrada, ou então por conta de pessoas famosas terem feito.</p>
+  <p>A prática desses procedimentos vem aumentado a medida que as redes sociais vão surgindo, pois muitos se comparam aos "corpos perfeitos" que ali são exibidos, de acordo com o site Jornal da USP, o procedimento entre os jovens cresceu em 140%, muito devido a esse avanço dessas mídias digitais e a busca por se sentir "aceito" nesse globo de informações rápidas.</p>
+  <p>Além disso, a á questão do cidadão não se sentir bem com o seu corpo, por conta de assidentes ou por terem nascido com essa condição, levando a não se sentir bem com isso e querer alterar, ou até por motivos de saúde, assim esse procedimentos estéticos são necessários.</p>
+  <p>Por tanto, se a sociedade não é afetada não terá tanto problema em se preocupar.</p>
+</div>
+
+<div id="redacao2" class="redacao">
+  <h2>Redação 2</h2>
+  <p>A assessibilidade no contexto brasileiro tem ganhado mais visibilidade dentro da sociedade, não por que o número de pessoas com deficiência aumentou, mas sim pela maior visibilidade que o governo do Brasil está dando para esses cidadãos, mostrando alternativas de inclusão para não deixar a população de lado.</p>
+  <p>De acordo com a Lei N° 10.098 que exige acessibilidade para todas as pessoas com algum tipo de deficiência, podemos ver essa lei sendo colocada em prática nas escolas por exemplo, com os pisos para cegos e rampas asseciveis pra cadeirantes, uma alternativa viável pra acolher as pessoas.</p>
+  <p>E isso vem se tornando cada vez mais visíveis, um exemplo é na Dinamarca Apartar disso podemos ver quão vantajoso é dar mais cacolhimento para os pcd (pessoas com deficiência), podendo aumentar a renda do país, afinal com mais pessoas trabalhando melhor para o país.</p>
+  <p>Assim demonstrando uma inclusão a todas a população.</p>
+</div>
+
+<div id="redacao3" class="redacao">
+  <h2>Redação 3</h2>
+  <p>A qualidade de vida e o bem-estar da população são influenciados por diversos fatores interligados que abrangem aspectos sociais, econômicos, ambientais e de saúde. Primeiramente, o acesso a serviços públicos essenciais, como saúde e educação, é fundamental para garantir condições dignas de vida. Uma população saudável e bem informada tem maior capacidade de desenvolver-se pessoal e profissionalmente, refletindo diretamente no bem-estar coletivo.</p>
+  <p>Além disso, a situação econômica desempenha papel crucial, pois a estabilidade financeira possibilita acesso a bens, lazer e segurança, elementos indispensáveis para uma vida satisfatória. A desigualdade social, presente em muitos países, compromete a qualidade de vida ao restringir esses recursos a parcelas da população.</p>
+  <p>O meio ambiente também é um fator decisivo, pois a poluição, o desmatamento e a falta de áreas verdes impactam negativamente a saúde física e mental dos indivíduos. Ambientes urbanos planejados, com espaços de convivência e infraestrutura adequada, promovem omovem maior conforto e segurança.</p>
+  <p>Por fim, a valorização das relações sociais e o estímulo à cultura e ao lazer são essenciais para o equilíbrio emocional e o desenvolvimento de uma sociedade harmoniosa. Assim, a qualidade de vida depende da integração de políticas públicas eficazes e da conscientização coletiva sobre a importância desses fatores.</p>
+</div>
+
+<div id="redacao4" class="redacao">
+  <h2>Redação 4</h2>
+  <p>As mudanças climáticas têm causado grandes impactos no Brasil, país marcado pela diversidade ambiental e econômica. O aumento da temperatura global, causado pela emissão de gases de efeito estufa, provoca alterações nos padrões climáticos, como secas prolongadas no Nordeste e enchentes no Sul.</p>
+  <p>Esses eventos extremos prejudicam a agricultura, que é essencial para a economia brasileira e a segurança alimentar da população. Além disso, o desmatamento na Amazônia contribui para o aquecimento global, destruindo biomas importantes e liberando carbono na atmosfera.</p>
+  <p>Essa degradação agrava ás mudanças climáticas, criando um ciclo negativo para o meio ambiente. As consequências sociais também são graves, afetando principalmente comunidades vulneráveis, que sofrem com a escassez de água, doenças e perdas econômicas.</p>
+  <p>Portanto, é urgente que o Brasil invista em políticas públicas de preservação ambiental, energias renováveis e educação ambiental. Somente com ações coordenadas será possível reduzir os efeitos das mudanças climáticas e garantir um futuro sustentável para as próximas gerações.</p>
+</div>
+
+<div id="redacao5" class="redacao">
+  <h2>Redação 5</h2>
+  <p>O crescimento acelerado da tecnologia tem aumentado a produção e o consumo de aparelhos eletrônicos, gerando uma grande quantidade de lixo eletrônico. Quando esse tipo de resíduo é descartado de forma inadequada, provoca sérios impactos ambientais, sociais e econômicos.</p>
+  <p>Primeiramente, o lixo eletrônico contém materiais tóxicos, como mercúrio e chumbo, que, ao entrarem em contato com o solo e a água, contaminam o meio ambiente e prejudicam a saúde de animais e humanos. Essa contaminação pode causar doenças graves e desequilibrios nos ecossistemas.</p>
+  <p>Além disso, o descarte incorreto expõe trabalhadores informais que desmontam esses aparelhos sem proteção adequada, colocando suas vidas em risco devido à exposição a substâncias nocivas. Essa situação evidencia a falta de políticas públicas eficazes para o manejo desse tipo de resíduo. Por outro lado, a reciclagem do lixo eletrônico oferece uma solução sustentável.</p>
+  <p>Ao recuperar materiais valiosos, como ouro e cobre, ela reduz a extração de recursos naturais e gera empregos, fomentando a economia circular. Portanto, é essencial que haja conscientização, políticas públicas e infraestrutura para o descarte correto do lixo eletrônico, a fim de minimizar seus impactos negativos e promover um futuro sustentável.</p>
+</div>
+
+
+  <div id="redacao6" class="redacao">
+    <h2>Redação 6</h2>
+    <p>O consumo de alimentos ultraprocessados tem crescido significativamente nas últimas décadas, influenciado pela praticidade, pelo sabor e pela facilidade de acesso. No entanto, essa tendência traz sérias consequências para a saúde da população.</p>
+    <p>Alimentos ultraprocessados são aqueles que passam por diversas etapas industriais e contêm grandes quantidades de aditivos químicos, conservantes, açúcares, gorduras saturadas e sódio. O consumo frequente desses produtos está associado ao aumento do risco de doenças crônicas, como obesidade, diabetes tipo 2, hipertensão e problemas cardiovasculares. Além disso, esses alimentos costumam ter baixo valor nutricional, contribuindo para deficiências de vitaminas e minerais essenciais ao bom funcionamento do organismo. </p>
+    <p>O excesso de açúcar e gordura também pode prejudicar o sistema imunológico e aumentar a inflamação no corpo.
+Outro problema importante é a influência dos ultraprocessados nos hábitos alimentares, principalmente entre crianças e adolescentes, que tendem a preferir esses produtos em detrimento de alimentos naturais e frescos, como frutas, legumes e verduras</p>
+    <p>Dessa forma, é fundamental promover a conscientização sobre os riscos do consumo excessivo de ultraprocessados, incentivando uma alimentação equilibrada e saudável para garantir a qualidade de vida e a prevenção de doenças.</p>
+</div>
+
+<div id="redacao7" class="redacao">
+    <h2>Redação 7</h2>
+    <p>Com o avanço da internet, os jogos de aposta online se tornaram amplamente acessíveis, contribuindo para o aumento da dependência entre os usuários. Essa prática é estimulada por fatores como a disponibilidade 24 horas por dia, a ausência de fiscalização efetiva e estratégias de design que reforçam o engajamento, como recompensas rápidas e a ilusão de controle Jovens e pessoas em situação de vulnerabilidade econômica estão entre os mais afetados, atraídos pela promessa de lucro fácil.</p>
+    <p>Os efeitos desse vício são diversos e alarmantes. No
+
+aspecto psicológico, destaca-se o desenvolvimento de transtornos como ansiedade, depressão e isolamento social. Financeiramente, as perdas constantes podem levar ao endividamento e até à prática de crimes. As relações familiares também sofrem, gerando conflitos e instabilidade emocional.</p>
+    <p>A falta de políticas públicas específicas agrava o cenário,
+tornando urgente a regulamentação das plataformas de aposta online. É necessário limitar o acesso, fiscalizar a publicidade e investir em campanhas educativas sobre os riscos do jogo compulsivo.</p>
+    <p>Além disso, o fortalecimento da rede de apoio em saúde mental é essencial para tratar os dependentes e prevenir novos casos. Assim, será possível reduzir os danos dessa nova forma de vicio digital.</p>
+</div>
+
+<div id="redacao8" class="redacao">
+    <h2>Redação 8</h2>
+    <p>A Adultização é um tema que teve sua credibilidade na modernidade. Pois com o acesso continuo de crianças e adolescentes a internet, levou as mentes juvenis a entrar em contato com conteudos não apropriados para a idade, e a alta exposição de seus corpos acaba gerando problemas futuros.</p>
+    <p>Devido ao acesso deliberado de jovens a internet sem a devida responsabilidade ou supervisão paterna, as mentes ainda não desenvolvidas totalmente estão sujeitas a conteudos adultos, isso sendo completamente malefico pois a criança acaba achando descobrindo coisas que para a idade não é aconselhavel.</p>
+    <p>Juntamente a esse fator a exposição corporal é algo que é muito encontrado nesse mundo, podemos ver isso recentemente com a repercussão desses conteudos pelo influenciados Felca, que a partir dele os casos se tornaram tão repercutivos. De acordo com o influenciador muitas das revelações mostradas são a ponta do aceberg, muitos desses conteudos principalmente agora são ocultadas.</p>
+    <p>Essa informação mostra como a adultização é algo muito malefico para os jovens, precisando ser combatidas com politicas publicas como leis que inibam e proibam a postagem desse tipo de conteudo nas redes, e o acesso libertario de crianças a de ser inibida para melhor desenvolvimento de carater e cognição dessa pessoa.</p>
+</div>
+
+<div id="redacao9" class="redacao">
+    <h2>Redação 9</h2>
+    <p>O aumento da população idosa deveria ser motivo de felicidade, porem o etarismo impede a valorização dessa etapa de vida. Esse preconceito se manifesta quando a população idosa é tratada com desrespeito, principalmente no trabalho e nas redes sociais, pois essa faxetaria tem dificuldade em determinados assuntos relacionados. Tau situação revela uma sociedade que valoria a juventude e deixa de lado a parte com mais experiencia.</p>
+    <p>Para mudar esse cenario, é necessario promover campanhas educativas que incentivem o respeito entre gerações e combatam estereotipos sobre o envelhecimento. Alem disso, escolas e empresas devem criar espaços de convivencia entre jovens e idosos, favorecendo o aprendizado mutuo.</p>
+    <p>Portando, combater o etarismo requer esforço coletivo de todas as partes. A sociedade precisa reconhecer que envelhecer é natural e que todas as idades tem valor. Só assim sera possivel construir relações sociais mais justas e humanas, podendo viver assim em uma sociedade masi adequada.</p>
+</div>
+
+<div id="redacao10" class="redacao">
+    <h2>Redação 10</h2>
+    <p>A falta de responsabilidade financeira tem sido cada vez mais notória entre os jovens. E isso é demonstrado pelo sucesso das marcas com as publicidades de seus produtos e a quantidade de adolescente individados. Sendo isso, um malefício que precisa ser corrigido.</p>
+    <p>A publicidade pode aumentar demasiadamente o consumo desnecessário ente os jovens, ocasionando futuras dificuldades econômicas por falta de planejamento financeiro. Pois, essas mentes em desenvolvimento buscam conectar-se a algum nicho social para que se sintam incluídas, como é mostrado no seriado" Herry Danger", ao fazer simples salgadinhos virarem febre entre os adolescentes, acarretando no gasto desnecessário por necessidade de inclusão social.</p>
+    <p>Além disso, a falta de orientação acaba levando os jovens a não saberem como administrar suas finanças e investimentos. Um exemplo claro disso está no Big Brother, os ganhadores com menos idade por não saberem gerar seus ganhos, acabam gastando toda a quantia recebida, consequentemente empobrecendo novamente. Como diria o influenciador Primo Pobre" um pobre que ganhou muito dinheiro, mas não tem educação financeira, continua sendo pobre", mostrando que mesmo com estoque financeiro, a falta de planejamento poderá ocasionar a perca monetária total.
+</p>
+    <p>A partir de tais condutas, é preciso conscientizar a
+
+população juvenil, usando como meio a secretaria de educação, juntamente com órgãos adequados, para que seja mostrado o valor dessas células monetárias e como multiplicadas. Como diria Tio Patinhas, ilustre personagem da Disney, "pense no seu dinheiro como uma torta, separe uma parte para investir, e assim você enrriquece, fazendo as pequenas fatias crescerem, isso mostra que enrriquecer não é gastar o dinheiro ou deixar ele parado, mas sim, ele se multiplica para você.</p>
+</div>
+
+<div id="redacao11" class="redacao">
+    <h2>Redação 11</h2>
+    <p>A cultura Brasileira formada pela diversidade na dança, festas e saberes transmitidas por gerações, representa um tesouro nacional valiosissimo. No entanto, com a falta de incentivo governamental e pouco incentivo populacional, está fazendo com que a cultura seja esquecida. Como é demonstrado no filme " viva a vida é uma festa", aonde por falta de incentivo a música cultural passada por gerações foi se esvaindo com o tempo, dificultando a fortificação da cultura.</p>
+    <p>Em primeiro lugar, o poderio público não investe devidamente nas práticas culturais brasileiras, deixando de valorizar, por exemplo, nosso folclore. Com a falta de incentivo educacional sobre a arte brasilea e as poucas manifestações culturais proporcionadas pelo governo, faz com que a fraude e majestosa cultura desse povo seja até mesmo esquecidas pois cada vez menos jovens demonstram conhecimento cultural expressivo.</p>
+    <p>Além disso, parte da sociedade considera tais culturas inferiores, rústicas ou pobres em relação às de outros países. Um exemplo claro disso é o halloween, que é mais valorizado em algumas partes do Brasil que o Maracatu por exemplo. A mídia da mais espaço a cultura estrangeira que a nacional e isso se torna um malefício, fazendo com que a identidade cultural seja esvaida da sociedade regional, consequentemente levando ao profundo esquecimento até de algumas histórias regionais.</p>
+    <p>Nesse contexto, é necessário tomar medidas que revertam esse cenário. O ministério da Cultura juntamente com as escolas públicas, precisão desenvolver a cultura nas escolas, mostrando os festivais e os folclore para as crianças e o estado deve desenvolver afividades sociais para demonstrar tais culturas.</p>
+</div>
+
+<div id="redacao12" class="redacao">
+    <h2>Redação 12</h2>
+    <p>De acordo com o Instituto Brasileiro de Geografia e Estatística o (IBGE), cerca de 33 milhões de brasileiros vivem sem coleta de esgoto, pois as instituições governamentais não se responsabilizão devidamente e a falta de educação sanitária entre os cidadãos acaba agravando o problema. Essa realidade contraria a Constituição de 1988, onde afirma que o saneamento básico é direito de todos e deve ser corrigida</p>
+    <p>Em primeiro lugar, com a falta de visualização
+
+governamental em áreas de baixa infraestrutura e pouca destinação financeira a esses locais, faz com que até mesmo o essencial não seja proporcionado, como é o caso do saneamento básico Sendo maléfico, pois ocasionará doenças, por acumulo de dejetos nessa área, como era possível ver na idade média, com a falta de saneamento, doenças como leptospirose traziam milhões de vitimas para a época.</p>
+    <p>Além disso, o povo não tem a educação sanitária necessária. O que torna a região povoada ainda mais precárna sanitariamente. Como pode ser visto em regiões rurais, onde o lixo é descartado em meio as matas e os dejetos jogados em rios. Com isso não ocasionara apenas poluição visual mas sim, prejudicara a fauna e a população local.</p>
+    <p>Com isso, é notório perceber que o saneamento básico no Brasil ainda é escasso. Então o Governo Federal juntamente com a secretaria da educação devem impor politicas publicas como o encanamento do esgoto em regiões precárias e a educação sanitária nas escolas, pois fara com que a futura geração perceber o erro da atual e ajudarem a corrigi-los, para o crescimento de um país mais ecológico e limpo.</p>
+</div>
+
+<div id="redacao13" class="redacao">
+    <h2>Redação 13</h2>
+    <p>O esporte é um abrigo que tem se demonstrado cada vez mais necessário atualmente, pois a ação faz com que jovens de periferia sejam tentados a entrar para o crime, além disso, o esporte desenvolve o cidadão socialmente com o tempo.</p>
+    <p>Em primeiro lugar, a vida de crianças e adolescentes nas periferias esta sujeita a riscos como a ida ao tráfico, por isso 0 esporte entra como ferramenta de ação eficas, contra esse tipo de situação. Podemos ver isso no filme "criando campeãs", onde o tenis faz com que as crianças não entrem no mundo erronio, aonde foram inseridas. E a ida aos esportes abre portas para vidas mais estaveis financeiramente um exemplo claro disso é o jogador de futebol, Cristiano Ronaldo que saiu da periferia de portugal e está morando em dubai.</p>
+    <p>Além disso, as praticas esportivas desenvolve nos cidadãos, o cooperativismo, o respeito mutuo e a capacidade de solucionar problemas de uma forma rapida e eficas, fazendo com que a mentalidade de ser bem sucedida seja criada. Como diria Cristiano Ronaldo, "se eu não me achar o melhor não irei conseguir dar o meu melhor", isso pode ser usado em qualquer momento da vida. Fazendo criar responsabilidades para as ocasiões.
+</p>
+    <p>Diante deste cenário, é notorio perceber que o esporte é uma ferramenta essencial tanto para o desenvolvimento social tanto para o desenvolvimento coletivo. Com isso, cabe ao ministerio do esporte, juntamente com a secretaria de educação devem implementar, culturas esportivas dentro dos suburbios, motivando os jovens a não entraram para a via erronia, além de mudar seu futuro atravez do esporte.</p>
+</div>
+
+<div id="redacao14" class="redacao">
+    <h2>Redação 14</h2>
+    <p>O trabalho voluntário tem se mostrado essencial no combate as desigualdades sociais, com tudo o aumento das desigualdades acaba gerando uma super demanda para essas instituições, que por sua vez precisam de ajudas externas para uma boa organização desse maleficio, e a busca por alternativas mas relevantes para solucionar esse problema.</p>
+    <p>Em primeiro lugar, é necessário destacar que o trabalho voluntário é uma forma eficiente de minimizar os efeitos da desigualdade social, especialmente em comunidades necessitadas. A atuação de voluntários em projetos sociais contribuem com serviços e apoio que muitas vezes o estado não consegue oferecer de forma plena. No entanto, apesar dessa importância, a atuação voluntária sozinha não é suficiente para combater o problema de forma ampla </p>
+    <p>Com o aumento da desigualdade, sem recursos humanos e financeiros suficientes para atender a demanda.</p>
+    <p>Portanto, mesmo o trabalho voluntário seja uma ferramenta essêncial no enfrentamento das desigualdades, ele precisa ser valorizado e apoiado por políticas públicas e iniciativas privadas. Somente com a união entre sociedade civil, governo e instituições será possível garantir que o voluntário cumpra seu papel sem ser sobrecarregado.</p>
+</div>
+
+</main>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
